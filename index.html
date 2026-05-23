@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HackPage – Code the Future</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ───── CUSTOM CURSOR ───── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ───── NAVBAR ───── -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="logo">H<span class="logo-accent">2</span>S</div>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#how">How to participate?</a>
+        <a href="#challenges">Challenges</a>
+        <a href="#schedule">Schedules</a>
+        <a href="#rewards">Rewards</a>
+        <a href="#faq">FAQs</a>
+      </nav>
+      <a href="#" class="btn-signin">Sign In</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ───── HERO ───── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-figure">
+        <div class="figure-glow"></div>
+        <img
+          src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=400&q=80"
+          alt="Futuristic figure"
+          class="hero-img"
+          id="heroImg"
+        />
+      </div>
+      <div class="hero-text">
+        <h1 class="hero-title">
+          <span class="title-line">CODE THE</span>
+          <span class="title-line accent">FUTURE</span>
+        </h1>
+        <p class="hero-sub">Where Innovation Becomes Reality</p>
+      </div>
+    </div>
+    <a href="#about" class="btn-register hero-cta">Register Now</a>
+  </section>
+
+  <!-- ───── ABOUT ───── -->
+  <section class="section about" id="about">
+    <p class="section-tag">ABOUT HACKATHON</p>
+    <h2 class="section-title">WHO CAN <br />PARTICIPATE?</h2>
+    <p class="about-body">
+      Welcome to the Lorem Ipsum Innovation Hackathon, an exhilarating platform designed to foster innovation
+      and creativity in the domain of advanced technology and futuristic solutions. Organized by the National
+      Center for Applied Research and supported by Hack2skill, this hackathon invites undergraduate students,
+      graduate/postgraduate students, and PhD researchers to collaborate and solve critical challenges.
+    </p>
+    <a href="#" class="btn-primary">Apply Now</a>
+
+    <div class="who-cards">
+      <div class="who-card reveal">
+        <div class="who-icon">🎓</div>
+        <p>Undergraduate<br />Students</p>
+      </div>
+      <div class="who-card reveal">
+        <div class="who-icon">📚</div>
+        <p>Graduate / Postgraduate<br />Students</p>
+      </div>
+      <div class="who-card reveal">
+        <div class="who-icon">🔬</div>
+        <p>PhD Students /<br />Research Scholars</p>
+      </div>
+    </div>
+    <p class="note">Note: Working Professionals are not eligible to participate in the hackathon.</p>
+  </section>
+
+  <!-- ───── WHAT IS THE HACKATHON ───── -->
+  <section class="section what" id="what">
+    <div class="what-inner">
+      <div class="what-text reveal">
+        <h2 class="section-title left">WHAT IS THE<br />HACKATHON?</h2>
+        <p>
+          The Lorem Ipsum Innovation Hackathon is a flagship event crafted to uncover pioneering ideas in
+          science, technology, and system design. As technological advancements accelerate globally, this
+          initiative aims to bridge academic knowledge with practical implementation.
+        </p>
+        <p>
+          Participants will work on challenge statements designed by leading R&amp;D units, applying
+          theoretical expertise to build innovative prototypes and solutions with potential real-world
+          application.
+        </p>
+        <div class="countdown-wrap">
+          <p class="countdown-label">Submission Closing In:</p>
+          <div class="countdown" id="countdown">
+            <div class="cd-block"><span id="cd-days">16</span><label>Days</label></div>
+            <div class="cd-sep">:</div>
+            <div class="cd-block"><span id="cd-hours">12</span><label>Hours</label></div>
+            <div class="cd-sep">:</div>
+            <div class="cd-block"><span id="cd-mins">42</span><label>Mins</label></div>
+            <div class="cd-sep">:</div>
+            <div class="cd-block"><span id="cd-secs">31</span><label>Secs</label></div>
+          </div>
+        </div>
+        <a href="#" class="btn-primary">Register Now</a>
+      </div>
+
+      <!-- Photo collage -->
+      <div class="what-collage reveal">
+        <div class="collage-item c1 hover-zoom">
+          <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?w=400&q=80" alt="laptop" />
+        </div>
+        <div class="collage-item c2 hover-zoom">
+          <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=400&q=80" alt="globe" />
+        </div>
+        <div class="collage-item c3 hover-zoom">
+          <img src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?w=400&q=80" alt="vr" />
+        </div>
+        <div class="collage-item c4 hover-zoom">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=400&q=80" alt="team" />
+        </div>
+        <div class="collage-item c5 hover-zoom">
+          <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=400&q=80" alt="audience" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── WHY PARTICIPATE ───── -->
+  <section class="section why" id="why">
+    <p class="section-tag">WHY PARTICIPATE?</p>
+
+    <!-- Astronaut with animated background -->
+    <div class="astro-wrap">
+      <div class="astro-bg">
+        <div class="astro-ring ring-1"></div>
+        <div class="astro-ring ring-2"></div>
+        <div class="astro-ring ring-3"></div>
+        <div class="astro-stars" id="astroStars"></div>
+        <div class="astro-glow"></div>
+      </div>
+      <img
+        src="https://images.unsplash.com/photo-1541873676-a18131494184?w=500&q=80"
+        alt="Astronaut"
+        class="astro-img hover-tilt"
+        id="astroImg"
+      />
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card reveal left-card">
+        <h4>Mentorship from Experts</h4>
+        <p>Gain invaluable insights and guidance from experienced technologists and domain experts.</p>
+      </div>
+      <div class="why-card reveal left-card">
+        <h4>Networking</h4>
+        <p>Connect with peers, professionals, and innovation leaders from across the nation.</p>
+      </div>
+      <div class="why-card reveal right-card">
+        <h4>Internship Opportunities</h4>
+        <p>Stand a chance to secure internships at top institutions and innovation labs.</p>
+      </div>
+      <div class="why-card reveal right-card">
+        <h4>Real-World Impact</h4>
+        <p>Contribute to meaningful challenges that aim to improve lives and systems at scale.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── HOW TO PARTICIPATE ───── -->
+  <section class="section how" id="how">
+    <p class="section-tag">HOW TO PARTICIPATE?</p>
+    <div class="steps-grid">
+      <div class="step reveal">
+        <div class="step-icon">01</div>
+        <h4>Register<br />for Hackathon</h4>
+        <p>Sign up now to participate in the hackathon.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-icon">02</div>
+        <h4>Form<br />your Teams</h4>
+        <p>Collaborate with like-minded individuals to form teams.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-icon">03</div>
+        <h4>Choose<br />a Challenge</h4>
+        <p>Select from the list of challenges provided.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-icon">04</div>
+        <h4>Innovate<br />and Develop</h4>
+        <p>Work on your solutions, supported by resources and mentorship.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-icon">05</div>
+        <h4>Submit<br />Your Solution</h4>
+        <p>Present your innovative ideas for evaluation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── CHALLENGES ───── -->
+  <section class="section challenges" id="challenges">
+    <p class="section-tag">CHALLENGES</p>
+    <div class="challenges-list" id="challengesList">
+      <!-- generated by JS -->
+    </div>
+  </section>
+
+  <!-- ───── SCHEDULE ───── -->
+  <section class="section schedule" id="schedule">
+    <p class="section-tag">HACKATHON SCHEDULE</p>
+
+    <!-- Interactive timeline slider -->
+    <div class="timeline-slider-wrap">
+      <div class="timeline-track" id="timelineTrack">
+        <div class="timeline-progress" id="timelineProgress"></div>
+        <div class="timeline-events" id="timelineEvents">
+          <!-- injected by JS -->
+        </div>
+      </div>
+      <div class="timeline-nav">
+        <button class="tl-btn" id="tlPrev" aria-label="Previous">&#8592;</button>
+        <span class="tl-counter" id="tlCounter">1 / 4</span>
+        <button class="tl-btn" id="tlNext" aria-label="Next">&#8594;</button>
+      </div>
+      <div class="timeline-detail" id="timelineDetail"></div>
+    </div>
+  </section>
+
+  <!-- ───── REWARDS ───── -->
+  <section class="section rewards" id="rewards">
+    <p class="section-tag">REWARDS AND BENEFITS</p>
+    <div class="rewards-grid">
+      <div class="reward-card reveal hover-zoom">
+        <div class="reward-icon">🏆</div>
+        <h4>Mentorship from Experts</h4>
+        <p>Work under the guidance of domain professionals and technology mentors.</p>
+      </div>
+      <div class="reward-card reveal hover-zoom">
+        <div class="reward-icon">🌟</div>
+        <h4>Recognition and Internship Opportunities</h4>
+        <p>Outstanding performers may receive offers for internships or collaboration opportunities.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── FAQ ───── -->
+  <section class="section faq" id="faq">
+    <p class="section-tag">FREQUENTLY ASKED QUESTIONS</p>
+    <div class="faq-list" id="faqList">
+      <!-- injected by JS -->
+    </div>
+  </section>
+
+  <!-- ───── FOOTER ───── -->
+  <footer class="footer">
+    <div class="footer-bg"></div>
+    <p class="footer-logo">H<span>2</span>S</p>
+    <p class="footer-copy">&copy; 2025 Hack2Skill. All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
